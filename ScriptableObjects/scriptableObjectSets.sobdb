@@ -1,0 +1,14 @@
+{
+	"scriptableObjectSetList": [
+		{
+		"scriptableObjectSet": "$SURVIVAL_DATA/ScriptableObjects/scriptableObjectSets/sob_quests.sobset"
+		},
+		{
+			"scriptableObjectSet": "$SURVIVAL_DATA/ScriptableObjects/scriptableObjectSets/sob_managers.sobset"
+		},
+
+		{
+			"scriptableObjectSet": "$CONTENT_DATA/ScriptableObjects/ScriptableObjectSets/example.sobset"
+		}
+	]
+}
