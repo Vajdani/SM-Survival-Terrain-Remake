@@ -87,14 +87,12 @@ function Create( xMin, xMax, yMin, yMax, seed, data )
 		end
 	end
 
-	sm.terrainData.save( { g_uuidToPath, g_cellData } )
+	sm.terrainData.save( g_cellData )
 end
 
 function Load()
 	if sm.terrainData.exists() then
-		local data = sm.terrainData.load()
-		g_uuidToPath = data[1]
-		g_cellData = data[2]
+		g_cellData = sm.terrainData.load()
 		return true
 	end
 	return false
@@ -115,7 +113,7 @@ function GetCellTileUidAndOffset( cellX, cellY )
 				g_cellData.xOffset[cellY][cellX],
 				g_cellData.yOffset[cellY][cellX]
 	end
-	return sm.uuid.getNil(), 0, 0
+	return uuid_nil, 0, 0
 end
 
 function GetTileLoadParamsFromWorldPos( x, y, lod )
